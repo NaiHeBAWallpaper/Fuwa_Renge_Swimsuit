@@ -1,3 +1,5 @@
+![Fuwa Renge (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Fuwa Renge (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
